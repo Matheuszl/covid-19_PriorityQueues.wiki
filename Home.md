@@ -11,5 +11,12 @@
 
 > Justifica-se o uso desse algoritmo, devido sua implementação usar uma árvore completa, sendo adequado para armazenar dados em matriz. Além disso, esse algoritmo conta com Min Heap e/ou Max Heap, e para aplicações em Fila de Prioridade oferece suporte a operações _insert(), delete(), extractmax() e reduceKey(), em tempo 0(logn)_. Assim o algoritmo deve resolver o problema e cumprir o objetivo, que é o tratamento das informações, como ler dado a dado retornando uma prioridade para cada um, assim teremos por final uma fila de dados organizada por prioridade.
 
-
-
+### Desenvolvimento em sprints de 1 semana:
+1. Pré-projeto
+2. Projeto
+3. Implementação
+4. Projeto de avaliação
+5. Avaliação analítica
+6. Avaliação experimental 
+7. Resultados 
+8. Apresentação final 
